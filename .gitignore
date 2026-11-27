@@ -1,0 +1,22 @@
+# Compiled binaries (distribute via GitHub Releases)
+*.exe
+*.dll
+*.pdb
+
+# User-specific shortcuts, groups, and generated icons (contain local paths)
+groups/
+shortcuts/
+taskbar_pins/
+assets/group_icons/
+assets/app.ico
+*.lnk
+*.url
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
+*.user
+*.suo

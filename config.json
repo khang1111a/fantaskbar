@@ -1,0 +1,14 @@
+{
+  "mode": "both",
+  "shortcutsFolder": "shortcuts",
+  "sortBy": "name",
+  "appearance": {
+    "iconSize": 52,
+    "itemSpacing": 64,
+    "arcRadius": 860,
+    "hoverScale": 1.22,
+    "maxItems": 10,
+    "showTrayIcon": true
+  },
+  "items": []
+}
